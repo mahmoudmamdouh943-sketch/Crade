@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohamed</title>
+    <!-- links Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <!-- Links Css -->
+    <link rel="stylesheet" href="./CSS/all.min.css">
+    <link rel="stylesheet" href="./CSS/bootstrap.min.css">
+    <link rel="stylesheet" href="./CSS/style.css">
+</head>
+
+<body>
+    <section>
+        <h1 class="text-primary fw-bolder text-center p-3">Product Managment System</h1>
+        <div class="container">
+            <div class="row">
+                <div class="form-floating mb-3">
+                    <input oninput="validateproductinputs(this)" type="text" class="form-control" id="ProductName"
+                        placeholder="name@example.com">
+                    <label for="ProductName">Product name</label>
+                </div>
+                <div class="form-floating">
+                    <input oninput="validateproductinputs(this)" type="number" class="form-control" id="ProductPrice"
+                        placeholder="123">
+                    <label for="ProductPrice">Product price</label>
+                </div>
+                <div class="form-floating mt-3">
+                    <input oninput="validateproductinputs(this)" type="text" class="form-control" id="ProductCategory"
+                        placeholder="name@example.com">
+                    <label for="ProductCategory">Product category</label>
+                </div>
+                <div class="form-floating mt-3">
+                    <textarea oninput="validateproductinputs(this)" class="form-control"
+                        placeholder="Leave a comment here" id="ProductDescription"></textarea>
+                    <label for="ProductDescription">Product description</label>
+                </div>
+                <div class="form-floating mt-3">
+                    <input type="file" class="form-control" accept="image/*" id="ProductImage"
+                        placeholder="name@example.com">
+                    <label for="ProductImage">Product image</label>
+                </div>
+
+            </div>
+            <button id="addBtn" class="btn btn-primary mt-2 d-block ms-auto" onclick="addProduct()"
+                disabled>Add</button>
+            <button id="updateBtn" class="btn btn-success mt-2 d-block ms-auto d-none"
+                onclick="updateproduct()">update</button>
+        </div>
+
+        <div class="container">
+
+            <div class="form-floating mt-3">
+                    <input oninput="searchProducts(this.value)" type="search" class="form-control" id="ProductSearchInput" placeholder="Search product name">
+                    <label for="ProductSearchInput">Search Product name</label>
+                </div>
+            <div class="table-responsive custom-table">
+                <table class="table text-center align-middle">
+                    <thead class="table-light">
+                        <tr>
+                            <th scope="col">No.</th>
+                            <th scope="col">Image</th>
+                            <th scope="col">Name</th>
+                            <th scope="col">Price</th>
+                            <th scope="col">Category</th>
+                            <th scope="col">descriptiuon</th>
+                            <th scope="col">Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="myBody">
+
+
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+    </section>
+
+
+
+
+    <script src="./JC/index.js"></script>
+</body>
+
+</html>
